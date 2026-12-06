@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Aakansha ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    color: white;
+}
+
+.container {
+    text-align: center;
+    padding: 25px;
+    max-width: 500px;
+}
+
+.heart {
+    font-size: 65px;
+    animation: beat 1s infinite;
+}
+
+h1 {
+    font-size: 42px;
+    animation: beat 1s infinite;
+}
+
+p {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+button {
+    background: white;
+    color: #ff4081;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#message {
+    display: none;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.15); }
+}
+
+.floating {
+    position: absolute;
+    bottom: -30px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="heart">❤️</div>
+
+    <h1>Hey Aakansha! 🥰</h1>
+
+    <p>
+        Pata hai Aakansha... ❤️<br>
+        Tumhari smile mere liye bahut special hai.<br>
+        Tum naraz hoti ho toh achha nahi lagta.
+    </p>
+
+    <p>
+        Agar mujhse koi galti hui hai toh<br>
+        dil se SORRY! 🥺❤️<br>
+        Please ab maan bhi jao na!
+    </p>
+
+    <h2>YOU ARE SPECIAL TO ME 💖</h2>
+
+    <button onclick="showLove()">Click Karo Aakansha ❤️</button>
+
+    <div id="message">
+        I LOVE YOU AAKANSHA ❤️😘
+        <br><br>
+        Ek pyari si smile de do na! 🥹💕
+        <br>
+        Promise, tumhe hamesha khush rakhne ki koshish karunga! ❤️
+    </div>
+</div>
+
+<script>
+function showLove() {
+    document.getElementById("message").style.display = "block";
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "floating";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = "25px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 6000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
